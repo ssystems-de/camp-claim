@@ -1,0 +1,7 @@
+maintainers:
+- github: ssystems-de
+  name: ssystems GmbH
+- github: abias
+  name: Alexander Bias
+security-contact: security@ssystems.de
+labels: [fully-free, commercial-support-available]
